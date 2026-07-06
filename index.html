@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>肖家乐 - 个人简历</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        @media print {
+            body { background: white; }
+            .resume-container { box-shadow: none; margin: 0; max-width: 100%; }
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -5px;
+            top: 6px;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #2563eb;
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 font-sans antialiased">
+    <div class="resume-container max-w-5xl mx-auto bg-white shadow-xl my-6 flex flex-col md:flex-row">
+
+        <!-- 左侧深色侧边栏 -->
+        <aside class="md:w-2/5 bg-slate-900 text-white p-8">
+            <!-- 头像与姓名 -->
+            <div class="text-center mb-8">
+                <div class="w-28 h-28 mx-auto rounded-full bg-slate-700 flex items-center justify-center text-4xl font-bold mb-4 overflow-hidden">
+                    <span class="text-slate-300">肖</span>
+                </div>
+                <h1 class="text-2xl font-bold tracking-wide">肖家乐</h1>
+                <p class="text-slate-400 mt-1 text-sm">物联网应用技术 · 专科</p>
+                <p class="text-primary text-sm mt-2">求职意向：电商助理 / 测试 / 运营 / 客服</p>
+            </div>
+
+            <!-- 基本信息 -->
+            <div class="mb-7">
+                <h3 class="text-white font-semibold mb-3 text-sm uppercase tracking-wider border-b border-slate-700 pb-1">
+                    <i class="fa fa-user-o mr-2"></i>基本信息
+                </h3>
+                <ul class="space-y-2 text-slate-300 text-sm">
+                    <li><i class="fa fa-birthday-cake w-5 text-slate-500"></i> 2006.03.03</li>
+                    <li><i class="fa fa-flag w-5 text-slate-500"></i> 汉族 · 共青团员</li>
+                    <li><i class="fa fa-graduation-cap w-5 text-slate-500"></i> 专科在读</li>
+                    <li><i class="fa fa-map-marker w-5 text-slate-500"></i> 湖北</li>
+                </ul>
+            </div>
+
+            <!-- 联系方式 -->
+            <div class="mb-7">
+                <h3 class="text-white font-semibold mb-3 text-sm uppercase tracking-wider border-b border-slate-700 pb-1">
+                    <i class="fa fa-phone mr-2"></i>联系方式
+                </h3>
+                <ul class="space-y-2 text-slate-300 text-sm">
+                    <li><i class="fa fa-mobile w-5 text-slate-500 text-lg"></i> 19164105639</li>
+                    <li><i class="fa fa-envelope-o w-5 text-slate-500"></i> 1529284431@qq.com</li>
+                </ul>
+            </div>
+
+            <!-- 技能标签 -->
+            <div class="mb-7">
+                <h3 class="text-white font-semibold mb-3 text-sm uppercase tracking-wider border-b border-slate-700 pb-1">
+                    <i class="fa fa-code mr-2"></i>技能标签
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">Java</span>
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">Python</span>
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">Android</span>
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">C语言</span>
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">MySQL</span>
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">单片机</span>
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">传感器</span>
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">硬件排查</span>
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">软件测试</span>
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">Office</span>
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">电商运营</span>
+                    <span class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-300">售后客服</span>
+                </div>
+            </div>
+
+            <!-- 证书荣誉 -->
+            <div class="mb-7">
+                <h3 class="text-white font-semibold mb-3 text-sm uppercase tracking-wider border-b border-slate-700 pb-1">
+                    <i class="fa fa-certificate mr-2"></i>证书荣誉
+                </h3>
+                <ul class="space-y-1.5 text-slate-300 text-xs">
+                    <li>· 普通话二级甲等</li>
+                    <li>· 校级学习进步大学生</li>
+                    <li>· OpenHarmony 开放原子基础结课证书</li>
+                    <li>· 中央专项彩票公益金宏志助航计划结课证书</li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- 右侧主内容 -->
+        <main class="md:w-3/5 p-8">
+
+            <!-- 专业概要 -->
+            <section class="mb-7">
+                <h2 class="text-lg font-bold text-dark border-l-4 border-primary pl-3 mb-3">专业概要</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    物联网应用技术专业在读，专业成绩稳定在前5%，掌握 Java、Python、C 语言基础编程及 MySQL 数据库操作，具备 Android 开发、单片机与传感器相关技术基础。
+                    拥有二手数码电商自主运营与 OPPO 手机软件测试实战经验，熟练掌握数码硬件排查、客户沟通与售后处理能力。
+                    做事细致负责，学习能力强，善于借助工具与文档解决问题，可快速适配运营、测试、客服、运维类基础岗位。
+                </p>
+            </section>
+
+            <!-- 教育背景 -->
+            <section class="mb-7">
+                <h2 class="text-lg font-bold text-dark border-l-4 border-primary pl-3 mb-3">教育背景</h2>
+                <div class="relative pl-5 border-l border-slate-200 timeline-item">
+                    <div class="flex justify-between items-start mb-1">
+                        <div>
+                            <h3 class="font-semibold text-dark">湖北生物科技职业学院</h3>
+                            <p class="text-xs text-slate-500">物联网应用技术 · 专科</p>
+                        </div>
+                        <span class="text-xs text-primary font-medium whitespace-nowrap">2024.07 - 至今</span>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-2">
+                        主修：Python编程、安卓开发、C语言、数据库、单片机、自动识别技术、传感器
+                    </p>
+                    <p class="text-xs text-slate-600 mt-1">在校成绩稳定在专业前 5%</p>
+                </div>
+            </section>
+
+            <!-- 项目经历 -->
+            <section class="mb-7">
+                <h2 class="text-lg font-bold text-dark border-l-4 border-primary pl-3 mb-3">项目与实践经历</h2>
+
+                <!-- 项目1 -->
+                <div class="relative pl-5 border-l border-slate-200 timeline-item pb-5">
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="font-semibold text-dark text-sm">二手数码电商自主运营 · 负责人</h3>
+                        <span class="text-xs text-primary font-medium whitespace-nowrap">2024.04 - 至今</span>
+                    </div>
+                    <ul class="text-xs text-slate-600 space-y-1 mt-2">
+                        <li>· 负责数码产品、传感器全链路运营，独立完成设备功能检测、成色定级、商品上架与文案撰写</li>
+                        <li>· 承接客户全流程咨询，高效处理退换货、故障答疑等售后场景，保障服务体验</li>
+                        <li>· 跟进订单发货、物流跟踪与售后闭环，具备电商运营、客群服务与纠纷处理经验</li>
+                        <li>· 熟练完成数码产品硬件检测与基础故障排查，具备硬件品控、功能测试实操基础</li>
+                    </ul>
+                </div>
+
+                <!-- 项目2 -->
+                <div class="relative pl-5 border-l border-slate-200 timeline-item pb-5">
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="font-semibold text-dark text-sm">OPPO 手机软件测试项目 · 测试参与人员</h3>
+                        <span class="text-xs text-primary font-medium whitespace-nowrap">在校期间</span>
+                    </div>
+                    <ul class="text-xs text-slate-600 space-y-1 mt-2">
+                        <li>· 参与 OPPO 手机系统与应用软件 Bug 测试，按用例完成功能验证、场景复现与问题标准化记录</li>
+                        <li>· 精准反馈功能异常、兼容性问题与体验缺陷，同步测试结果与复现步骤</li>
+                        <li>· 熟悉软件测试基础流程，具备基础问题定位、复现验证与文档输出能力</li>
+                    </ul>
+                </div>
+
+                <!-- 项目3 -->
+                <div class="relative pl-5 border-l border-slate-200 timeline-item pb-5">
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="font-semibold text-dark text-sm">Android 课程设计项目 · 项目负责人</h3>
+                        <span class="text-xs text-primary font-medium whitespace-nowrap">在校期间</span>
+                    </div>
+                    <ul class="text-xs text-slate-600 space-y-1 mt-2">
+                        <li>· 担任小组项目负责人，统筹任务分工与进度推进，带领团队按时完成项目交付</li>
+                        <li>· 参与功能开发与问题排查，借助技术文档与工具解决开发问题，保障项目落地</li>
+                        <li>· 锻炼了团队协作、进度管控与自主解决问题的能力</li>
+                    </ul>
+                </div>
+
+                <!-- 项目4 -->
+                <div class="relative pl-5 border-l border-slate-200 timeline-item">
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="font-semibold text-dark text-sm">志愿服务</h3>
+                        <span class="text-xs text-primary font-medium whitespace-nowrap">在校期间</span>
+                    </div>
+                    <ul class="text-xs text-slate-600 space-y-1 mt-2">
+                        <li>· 参与多项公益志愿活动，完成服务保障与需求对接，具备服务意识、责任心与沟通能力</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 技能专长 -->
+            <section class="mb-7">
+                <h2 class="text-lg font-bold text-dark border-l-4 border-primary pl-3 mb-3">技能专长</h2>
+                <div class="grid grid-cols-2 gap-3 text-xs">
+                    <div>
+                        <h4 class="font-semibold text-dark mb-2">开发技术</h4>
+                        <p class="text-slate-600">Java / Python / C 语言基础</p>
+                        <p class="text-slate-600">Android 基础开发</p>
+                        <p class="text-slate-600">MySQL 基础查询</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-dark mb-2">硬件与测试</h4>
+                        <p class="text-slate-600">单片机 / 传感器原理</p>
+                        <p class="text-slate-600">计算机硬件排查</p>
+                        <p class="text-slate-600">软件功能测试基础</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-dark mb-2">办公与运营</h4>
+                        <p class="text-slate-600">Office 全套办公软件</p>
+                        <p class="text-slate-600">电商运营 / 售后客服</p>
+                        <p class="text-slate-600">数据整理与文档撰写</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-dark mb-2">综合能力</h4>
+                        <p class="text-slate-600">AI 工具辅助提效</p>
+                        <p class="text-slate-600">自主学习 / 问题排查</p>
+                        <p class="text-slate-600">团队协作 / 责任心强</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 自我评价 -->
+            <section>
+                <h2 class="text-lg font-bold text-dark border-l-4 border-primary pl-3 mb-3">自我评价</h2>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                    具备扎实的物联网专业基础与多场景实践经验，能够快速适配运营、客服、测试、运维类基础岗位。
+                    做事踏实严谨、耐心细致，有良好的沟通能力与服务意识。
+                    学习主动性强，面对陌生问题能够主动查阅资料、寻求解决方案，愿意在岗位上深耕学习，认真完成各项工作任务。
+                </p>
+            </section>
+
+        </main>
+    </div>
+
+    <footer class="text-center text-slate-400 text-xs py-3">
+        © 2026 肖家乐 · 个人简历
+    </footer>
+</body>
+</html>
